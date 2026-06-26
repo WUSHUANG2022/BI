@@ -1,0 +1,22 @@
+.obsidian-bi-container {
+  padding: 12px;
+  height: 100%;
+  overflow-y: auto;
+}
+.obsidian-bi-container h2 {
+  margin: 0 0 12px 0;
+  font-size: 1.3em;
+}
+.obsidian-bi-container table th:hover {
+  background: var(--background-modifier-hover);
+}
+.obsidian-bi-container select, 
+.obsidian-bi-container button {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.obsidian-bi-container button:hover {
+  opacity: 0.85;
+}
